@@ -8,7 +8,7 @@
 
 ## Kiểm tra bài
 
-Tệp ZIP chứa thư mục `starter` đầy đủ, bao gồm `device-api/.git`, hai commit của Nam và các thay đổi chưa commit. Hai tệp Markdown bên ngoài ZIP là bản sao để đọc trên GitHub.
+Bạn có thể xem trực tiếp [toàn bộ mã nguồn, dữ liệu và bài làm](./starter/) trên GitHub. Để chạy `check.py`, hãy dùng [bản ZIP](./CNTT2_AIDD_Session06_InClass.zip) vì tệp này giữ cả thư mục `device-api/.git` với hai commit của Nam và các thay đổi chưa commit.
 
 Giải nén ZIP vào thư mục riêng. Từ thư mục `in-class` của gói đề gốc, chạy lệnh sau với đường dẫn đến thư mục vừa giải nén.
 
